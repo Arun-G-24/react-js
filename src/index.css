@@ -1,0 +1,20 @@
+#card{
+  max-width: 700px;
+  height: 540px;
+  
+  border: 1px solid double;
+  border-radius: 5px;
+  background-color: rgb(165, 199, 111);
+  display: inline-block;
+  padding: 20px;
+  margin: 10px;
+  gap: 10px;
+  text-align: center;
+
+}
+
+#card img{
+  width: 300px;
+  height: 400px;
+ 
+}
